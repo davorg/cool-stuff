@@ -1711,3 +1711,7 @@
   description: 'Earth Nullschool turns live global weather data into a mesmerizing, animated map of wind, ocean currents, temperature, and pollution. Drag the globe, change the forecast layer, and watch invisible planetary systems flow across the world in vivid color—it’s both a beautiful exploration and a surprisingly intuitive way to see Earth’s atmosphere in motion.'
   name: Earth Nullschool
   url: https://earth.nullschool.net/
+- date: 2026-12-11
+  description: 'Explore a world map made of real recordings captured in specific places: click a marker to hear street life, birdsong, train stations, markets, and other sonic snapshots from around the globe. It’s a quietly absorbing way to travel by ear, and the community-contributed recordings make every location feel personal and surprising.'
+  name: Radio Aporee Maps
+  url: https://aporee.org/maps/
