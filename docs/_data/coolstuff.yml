@@ -1715,3 +1715,7 @@
   description: 'Explore a world map made of real recordings captured in specific places: click a marker to hear street life, birdsong, train stations, markets, and other sonic snapshots from around the globe. It’s a quietly absorbing way to travel by ear, and the community-contributed recordings make every location feel personal and surprising.'
   name: Radio Aporee Maps
   url: https://aporee.org/maps/
+- date: 2026-12-20
+  description: 'The Pudding turns complex ideas into playful, interactive visual essays, and this one explores how people talk about climate change through the words they use. Scroll through its data-rich visuals to uncover patterns and perspectives—an engaging blend of journalism, design, and hands-on discovery.'
+  name: 'The Pudding: How To Talk About Climate Change'
+  url: https://pudding.cool/2020/12/climate/
