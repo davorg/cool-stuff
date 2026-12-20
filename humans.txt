@@ -11,5 +11,5 @@ Last update: Daily
 
 Standards: HTML5, CSS3
 
-Components: GitHub Pages, GitHub Actions, Jekyll, Minimal Mistakes, Perl
+Components: GitHub Pages, GitHub Actions, Jekyll, Minimal Improvements, Perl
 

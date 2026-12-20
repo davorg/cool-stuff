@@ -4,13 +4,13 @@ description: "A daily-updating list of the coolest websites on the web."
 url: "https://cool-stuff.co.uk"
 baseurl: ""
 
-remote_theme: mmistakes/minimal-mistakes@4.26.1
+remote_theme: davorg/minimal-improvements@v0.6.1
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-include-cache
-  - jekyll-data
   - jekyll-sitemap
 
 collections:

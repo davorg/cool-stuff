@@ -87,11 +87,16 @@ The home page and archive output descriptions through Markdown/HTML processing;
 the RSS description explicitly uses `xml_escape`. The feed uses each URL as its
 GUID and formats the date using `date_to_rfc822`.
 
-The site uses remote theme `mmistakes/minimal-mistakes@4.26.1`. Configured plugins
-are `jekyll-feed`, `jekyll-seo-tag`, `jekyll-include-cache`, `jekyll-data`, and
-`jekyll-sitemap`. The archive belongs to the `pages` collection. Sitemap inclusion
+The site uses remote theme `davorg/minimal-improvements@v0.6.1`. Configured plugins
+are `jekyll-remote-theme`, `jekyll-feed`, `jekyll-seo-tag`, `jekyll-include-cache`,
+and `jekyll-sitemap`. Jekyll reads `_data` without an additional plugin.
+The archive belongs to the `pages` collection. Sitemap inclusion
 defaults to false, with explicit opt-in on the home and archive pages. Google
 Analytics is configured in Jekyll and embedded directly in historical HTML.
+
+There are no local theme layout, include, Sass, or JavaScript overrides to move
+upstream. The home page, archive contents, and RSS feed render `coolstuff` data
+and remain site-specific. Historical HTML and CSS are independent static sites.
 
 ## Working locally and validating changes
 
