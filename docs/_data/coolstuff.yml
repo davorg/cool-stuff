@@ -1731,3 +1731,7 @@
   description: 'A short, interactive autobiographical game told through playful dialogue choices and visual storytelling. It uses the language of games to explore identity, family, and coming out with surprising warmth and nuance—an engaging little experience that stays with you after you finish.'
   name: Nicky Case’s Coming Out Simulator
   url: https://ncase.me/cos/
+- date: 2026-12-31
+  description: 'Turn drawings into music: sketch lines, shapes, and squiggles, then hear them transformed into playful sounds inspired by artist Wassily Kandinsky. It’s a delightfully immediate way to explore how visual patterns can become rhythm and melody, with no musical experience needed.'
+  name: 'Chrome Music Lab: Kandinsky'
+  url: https://musiclab.chromeexperiments.com/Kandinsky/
