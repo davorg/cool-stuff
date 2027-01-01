@@ -1735,3 +1735,7 @@
   description: 'Turn drawings into music: sketch lines, shapes, and squiggles, then hear them transformed into playful sounds inspired by artist Wassily Kandinsky. It’s a delightfully immediate way to explore how visual patterns can become rhythm and melody, with no musical experience needed.'
   name: 'Chrome Music Lab: Kandinsky'
   url: https://musiclab.chromeexperiments.com/Kandinsky/
+- date: 2027-01-01
+  description: 'The Boat is a beautiful, scroll-driven interactive story that takes you aboard a small vessel carrying refugees across the sea. As the tale unfolds, illustrations shift and move with your scrolling, blending comics, animation, and sound into an immersive experience. It’s a striking example of how a website can make storytelling feel like a journey.'
+  name: The Boat
+  url: https://theboat.tilda.ws/
